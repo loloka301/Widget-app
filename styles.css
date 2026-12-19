@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background: transparent;
+  overflow: hidden;
+  user-select: none;
+  -webkit-app-region: drag;
+}
+
+.widget {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform: scale(1.2); /* 1.2 = 20% maior (teste 1.1, 1.3, etc.) */
+  transform-origin: center center;
+}
+
+/* Base para todas as imagens e grupos se sobreporem exatamente */
+.grupo,
+.camada {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.camada {
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* Ordem visual (quem fica na frente de quem) */
+.corda-urso,
+.corda-nuvem,
+.corda-papel { z-index: 1; }
+.orelhas     { z-index: 2; }
+.cabeca-urso { z-index: 3; }
+.nuvem       { z-index: 4; }
+.estrelas-nuvem { z-index: 5; }
+.papel       { z-index: 6; }
+.estrela     { z-index: 10; }
+
+/* Animações suaves */
+.grupo-urso {
+  /* Ajuste a % para o ponto onde a corda do urso encosta na estrela */
+  transform-origin: 50% 12%;
+  animation: balanco-suave 5s ease-in-out infinite;
+}
+
+.grupo-nuvem {
+  /* Ajuste a % para o ponto onde a corda da nuvem sai do urso */
+  transform-origin: 50% 42%;
+  animation: balanco-suave 4s ease-in-out infinite reverse;
+}
+
+.grupo-papel {
+  /* Ajuste a % para o ponto onde a corda do papel sai da nuvem */
+  transform-origin: 50% 68%;
+  animation: balanco-suave 3.5s ease-in-out infinite;
+}
+
+/* Opcional: estrelinhas da nuvem piscando levemente */
+.estrelas-nuvem {
+  animation: brilho 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes balanco-suave {
+  0%, 100% { transform: rotate(-2deg); }
+  50%      { transform: rotate(2deg); }
+}
+
+@keyframes brilho {
+  0%   { opacity: 0.6; }
+  100% { opacity: 1; }
+}
