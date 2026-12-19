@@ -46,7 +46,7 @@ widget-app/
 ### Passo a passo
 1. Clone este repositório ou baixe os arquivos:
    ```bash
-   git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+   git clone [https://github.com/loloka301/Widget-app.git]
    ```
 2. Entre na pasta do projeto:
    ```bash
