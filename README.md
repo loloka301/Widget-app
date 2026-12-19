@@ -1,6 +1,6 @@
 # 🧸 Widget Ursinho (Desktop Widget)
 
-Um widget fofo e animado para a área de trabalho do Windows, construído com **Electron**, **HTML** e **CSS**. As ilustrações foram desenhadas à mão (em camadas separadas com fundo transparente) no **ibisPaint** e animadas em estilo móbile diretamente com CSS.
+Um widget fofo e animado para a área de trabalho do Windows, construído com **Electron**, **HTML** e **CSS**. As ilustrações foram desenhadas à mão (em camadas separadas com fundo transparente) e animadas em estilo móbile diretamente com CSS.
 
 ## ✨ Funcionalidades
 
@@ -15,7 +15,6 @@ Um widget fofo e animado para a área de trabalho do Windows, construído com **
 - [Node.js](https://nodejs.org/)
 - [Electron](https://www.electronjs.org/)
 - HTML5 e CSS3 (Keyframes, Transform, Flexbox)
-- ibisPaint (para a arte e separação das camadas em PNG transparente)
 
 ## 📂 Estrutura do Projeto
 
@@ -30,6 +29,7 @@ widget-app/
 │   ├── nuvem.png
 │   ├── estrelas-nuvem.png
 │   ├── corda-papel.png
+|   ├── icon.ico
 │   └── papel.png
 ├── index.html
 ├── styles.css
@@ -74,7 +74,7 @@ O executável será gerado dentro da pasta `dist/`.
 ## 🎨 Créditos
 
 - Arte e conceito visual feitos no **ibisPaint**.
-- Inspirado em tutoriais de widgets fofos com Electron.
+- Inspirado no tutorial da Nashallery "How to code your first cute application from scratch (beginner friendly & aesthetic :3)" onde ela ensina a criar um calendario usando electron (https://youtu.be/btxGSJ3Dh8E?si=sfoOX1x1PDyXGd3o)
 
 ---
 Feito com 💜
