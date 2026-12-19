@@ -4,7 +4,6 @@ Um widget fofo e animado para a área de trabalho do Windows, construído com **
 
 ## Prévia
 
-![Widget Ursinho](assets/preview.png)
 <img src="assets/preview.png" alt="Widget Ursinho" width="280" />
 
 ## ✨ Funcionalidades
