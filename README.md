@@ -2,9 +2,11 @@
 
 Um widget fofo e animado para a área de trabalho do Windows, construído com **Electron**, **HTML** e **CSS**. As ilustrações foram desenhadas à mão (em camadas separadas com fundo transparente) e animadas em estilo móbile diretamente com CSS.
 
-## Prévia
+## Prévia e Demonstração
 
-<img src="assets/preview.png" alt="Widget Ursinho" width="280" />
+| Prévia | Demonstração |
+| :---: | :---: |
+| ![Prévia do Widget Ursinho](assets/preview.png) | ![Animação do Widget Ursinho](assets/demo.gif) |
 
 ## ✨ Funcionalidades
 
